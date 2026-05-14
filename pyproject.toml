@@ -1,0 +1,12 @@
+[project]
+name = "fapi-kr3"
+version = "0.1.0"
+description = "FastAPI control work 3"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "passlib[bcrypt]",
+    "PyJWT",
+    "python-dotenv"
+]
